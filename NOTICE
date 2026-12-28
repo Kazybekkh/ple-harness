@@ -1,0 +1,5 @@
+taskbridge.py is copied from google-research/ple sample_submissions/taskbridge.py
+and remains licensed under Apache-2.0.
+
+This entry does not include the starter template's Pi agent, Node packages, or
+inherited artifacts/.
