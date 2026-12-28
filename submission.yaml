@@ -1,0 +1,15 @@
+# Entry for the Kaggle competition Google Agent Harness on Physical-Engineering's Last Exam.
+# The evaluator injects MODEL_* and OPENAI_* at runtime. This file holds no secrets.
+
+name: kazybek-ple-harness
+model_api: google-cloud/gemini-4-hydrogen
+install: >-
+  uv venv --python 3.12 /opt/harness/venv
+  && uv pip install --python /opt/harness/venv/bin/python -r {src}/requirements.txt
+serve: /opt/harness/venv/bin/python {src}/serve.py
+env:
+  REASONING_EFFORT: "xhigh"
+  MAX_OUTPUT_TOKENS: "32768"
+  COMPACT_AT_TOKENS: "120000"
+  TOKEN_CAP: "100000000"
+  LOG_LEVEL: "info"
